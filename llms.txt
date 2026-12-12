@@ -28,7 +28,7 @@ Domingos: cerrado.
 - Rosado: 38
 - Sidra: 1
 - Sin tipo indicado: 554
-- Tinto: 794
+- Tinto: 793
 - Vermouth: 11
 - Vodka: 3
 - Whisky: 1
