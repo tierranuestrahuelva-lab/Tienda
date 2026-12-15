@@ -23,7 +23,7 @@ Domingos: cerrado.
 - Ginebra: 2
 - Rosado: 28
 - Sin tipo indicado: 354
-- Tinto: 481
+- Tinto: 483
 - Vermouth: 7
 - Vodka: 3
 - Whisky: 1
