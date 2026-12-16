@@ -15,7 +15,7 @@ Domingos: cerrado.
 
 ## Referencias publicadas por tipo
 - Albariño: 1
-- Blanco: 143
+- Blanco: 142
 - Cognac: 1
 - Dulce: 21
 - Espumoso: 115
