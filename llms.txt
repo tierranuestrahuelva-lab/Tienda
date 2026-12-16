@@ -14,17 +14,16 @@ Sábados: 10:00–14:00.
 Domingos: cerrado.
 
 ## Referencias publicadas por tipo
-- Albariño: 1
-- Blanco: 142
+- Blanco: 116
 - Cognac: 1
 - Dulce: 21
-- Espumoso: 115
-- Generoso: 88
+- Espumoso: 96
+- Generoso: 66
 - Ginebra: 2
-- Rosado: 28
-- Sin tipo indicado: 348
-- Tinto: 491
-- Vermouth: 7
+- Rosado: 25
+- Sin tipo indicado: 309
+- Tinto: 352
+- Vermouth: 5
 - Vodka: 3
 - Whisky: 1
 
