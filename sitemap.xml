@@ -20,6 +20,7 @@
   <url><loc>https://www.tierranuestrahuelva.es/do/somontano</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/toro</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/ribeiro</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.tierranuestrahuelva.es/do/vino-de-pago</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/ribera-del-duero</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/rioja</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/ribeira-sacra</loc><lastmod>2026-12-23</lastmod></url>
@@ -41,7 +42,6 @@
   <url><loc>https://www.tierranuestrahuelva.es/do/vt-castilla</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/almansa</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/rias-baixas</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.tierranuestrahuelva.es/do/vino-de-pago</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/tokaj</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/manzanilla-sanlucar-de-barrameda</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/do/ucles</loc><lastmod>2026-12-23</lastmod></url>
@@ -55,6 +55,8 @@
   <url><loc>https://www.tierranuestrahuelva.es/ocasion/celebracion</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/ocasion/para-guardar</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/ocasion/diario</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.tierranuestrahuelva.es/diario/vino-de-rioja-crianza-reserva-gran-reserva</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.tierranuestrahuelva.es/diario/vino-ribera-del-duero-guia-para-elegir</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/diario/condado-de-huelva-el-vino-de-casa</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/diario/fino-manzanilla-amontillado-oloroso</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/diario/como-acertar-al-regalar-vino</loc><lastmod>2026-12-23</lastmod></url>
@@ -128,7 +130,6 @@
   <url><loc>https://www.tierranuestrahuelva.es/vino/blau-tinto-2023-103335</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/bloc-foie-pato-de-lafitte-lata-negra-130gr-s-trozo-101726</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/bobina-papel-regalo-texto-mariposas-62cm-60gr-3750917</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.tierranuestrahuelva.es/vino/bobina-plastico-burbuja-150m-x-120cm-ancho-103648</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/bobos-finca-casa-la-borracha-bobal-tinto-2023-210255</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/bosque-de-matasnos-tinto-2023-214195</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/bourbon-whiskey-jim-beam-etiq-blanca-101224</loc><lastmod>2026-12-23</lastmod></url>
@@ -291,8 +292,6 @@
   <url><loc>https://www.tierranuestrahuelva.es/vino/figuero-reserva-tinto-2019-3751634</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/figuero-vinas-viejas-15m-tinto-2021-3751635</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/fillaboa-albarino-blanco-2025-103201</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.tierranuestrahuelva.es/vino/film-extensible-paletizar-23-mc-blanco-500x300-2-3-102675</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.tierranuestrahuelva.es/vino/film-transp100-120m-35m-polipropileno-celofan-102578</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/finca-el-bosque-18m-tinto-2022-3750970</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/finca-martelo-reserva-tinto-2021-214239</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.tierranuestrahuelva.es/vino/finca-valinas-frades-fermentado-en-barrica-albarino-blanco-2021-60180</loc><lastmod>2026-12-23</lastmod></url>
