@@ -17,11 +17,11 @@ Domingos: cerrado.
 - Blanco: 116
 - Cognac: 1
 - Dulce: 18
-- Espumoso: 91
+- Espumoso: 89
 - Generoso: 66
 - Ginebra: 2
 - Rosado: 24
-- Sin tipo indicado: 293
+- Sin tipo indicado: 286
 - Tinto: 339
 - Vermouth: 5
 - Vodka: 3
