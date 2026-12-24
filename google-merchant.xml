@@ -575,21 +575,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>13751615</g:id>
-    <g:title>Bag In Box 15L Blanco Coop. Socorro</g:title>
-    <g:description>Blanco · D. O. Condado de Huelva · Uvas Zalema</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/bag-in-box-15l-blanco-coop-socorro-3751615</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/13751615.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Tierra Nuestra Huelva</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Blancos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>21.20 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>13751614</g:id>
     <g:title>Bag In Box 15L Tinto Coop. Socorro</g:title>
     <g:description>Tinto · D. O. Condado de Huelva · Uvas Tintilla de Rota</g:description>
@@ -1280,6 +1265,21 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
+    <g:id>13750193</g:id>
+    <g:title>Casa Agricola Pepe Mendoza Tinto 2023</g:title>
+    <g:description>Tinto · D. O. Alicante · Uvas Monastrell, Giró, Alicante bouschet · Añada 2023</g:description>
+    <g:link>https://www.tierranuestrahuelva.es/vino/casa-agricola-pepe-mendoza-tinto-2023-3750193</g:link>
+    <g:image_link>https://www.tierranuestrahuelva.es/img/13750193.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:brand>Tierra Nuestra Huelva</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Vinos &gt; Tintos &gt; Ecológicos</g:product_type>
+    <g:google_product_category>499676</g:google_product_category>
+    <g:price>12.00 EUR</g:price>
+    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
+  </item>
+  <item>
     <g:id>10101645</g:id>
     <g:title>Casa Castillo Las Gravas Viñas Viejas Tinto 2022</g:title>
     <g:description>Casa Castillo se localiza en el altiplano de Jumilla. Una propiedad de 400 hectáreas de las cuales 175 hectáreas están dedicadas al viñedo, buena parte del mismo ocupado por la variedad autóctona Monastrell, a la cual complementan algunas parcelas de Garnacha y Syrah. La propiedad comienza su andadura vinícola en 1991, cuando Nemesio Vicente y su hijo José María elaboraron su primer vino de las uvas de la finca: Casa Castillo Crianza 1991. Han pasado casi 30 años de aquella aventura cuasi experimental, 30 años en los que José María Vicente ha sido capaz de posicionar sus vinos en la cima de calidad de la D. O. Jumilla, entre los mejores vinos del panorama nacional, siendo pioneros en la revolución y percepción de esta región vitícola. Casa Castillo «Las Gravas» es un ensamblaje de Monastrell (80%) y Garnacha (20%) procedentes de un espectacular viñedo de suelos gravosos, lo que da nombre a</g:description>
@@ -1639,21 +1639,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>13750218</g:id>
-    <g:title>Champagne Charles Heidsieck Blanc de Blanc Brut</g:title>
-    <g:description>Un Champagne 100% Chardonnay de gran elegancia, con más de 4 años sobre lías que aportan una textura aterciopelada única. Combina la tensión y frescor de la Chardonnay con la suavidad y generosidad características de la Maison Charles Heidsieck. Vista: Color dorado cristalino con reflejos típicos de la variedad Chardonnay. Nariz: Aromas maduros de melocotón de viña, cítrico confitado, tilo, madreselva y avellana fresca. En segunda nariz, mandarina y limón. Boca: Ataque directo, puro y sin agresividad. Suavidad poco común para un Blanc de Blancs, con burbujas aterciopeladas. Final equilibrado, mineral y salino.</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/champagne-charles-heidsieck-blanc-de-blanc-brut-3750218</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/13750218.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Charles Heidsieck</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Espumosos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>73.00 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>13751530</g:id>
     <g:title>Champagne Charles Mignon Blanc de Blanc Extra Brut</g:title>
     <g:description>Blanc de Blancs 100% Chardonnay de los mejores terroirs de la Montagne de Reims y el valle del Marne, con 36 meses de crianza. Su dosaje Extra Brut de 5 g/l le aporta una frescura, mineralidad y pureza excepcionales. Vista: Dorado resplandeciente con espuma persistente y fina cadena de burbujas. Nariz: Aromas de flores blancas y cítricos con toque de mineralidad. Boca: Ataque incisivo y preciso. La baja dosificación revela salinidad y mineralidad. Gran pureza con evolución sedosa y discreta.</g:description>
@@ -1740,21 +1725,6 @@
     <g:identifier_exists>no</g:identifier_exists>
     <g:product_type>Vinos &gt; Espumosos &gt; Estuches</g:product_type>
     <g:price>49.60 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
-    <g:id>10254655</g:id>
-    <g:title>Champagne Pommery Apanage Brut</g:title>
-    <g:description>Champán de la alta cocina francesa, elaborado con una selección exclusiva de 17 Grands y Premiers Crus y criado un mínimo de 4 años en cavas de tiza. Cremoso, elegante y equilibrado, es el puente perfecto entre el aperitivo y la mesa. Vista: Brillante y reluciente con pequeñas burbujas. Nariz: Fresca, sutil y elegante. Delicados aromas a flor de azahar. Boca: Suave y redondo con un final cremoso. Aromas de vainilla y pera. Maridaje: aperitivo, primer plato de alta cocina francesa.</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/champagne-pommery-apanage-brut-254655</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10254655.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Pommery</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Espumosos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>49.00 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
@@ -1919,21 +1889,6 @@
     <g:product_type>Vinos &gt; Espumosos</g:product_type>
     <g:google_product_category>499676</g:google_product_category>
     <g:price>56.40 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
-    <g:id>10234431</g:id>
-    <g:title>Champagne Veuve Clicquot Ponsardin Brut Extra Old</g:title>
-    <g:description>Espumoso · D. O. Champagne · Uvas Pinot Noir, Chardonnay, Pinot Meunier</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/champagne-veuve-clicquot-ponsardin-brut-extra-old-234431</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10234431.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Veuve Clicquot</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Espumosos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>81.00 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
@@ -2801,6 +2756,21 @@
     <g:identifier_exists>no</g:identifier_exists>
     <g:product_type>Vinos &gt; Blancos &gt; Estuches</g:product_type>
     <g:price>110.00 EUR</g:price>
+    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
+  </item>
+  <item>
+    <g:id>13751250</g:id>
+    <g:title>Espumoso Cantagrillos Brut</g:title>
+    <g:description>Espumoso elaborado con Malvasía castellana y Chardonnay, con burbuja fina y notas de flores, miel y cítricos. Fresco y versátil, perfecto para aperitivos, mariscos y pescados, o simplemente para disfrutar solo. Vista: Limpio y brillante con tonalidades amarillentas y matices verdosos; burbuja fina que asciende formando rosarios. Nariz: Limpia y atractiva con notas florales, miel y afrutadas, principalmente manzanas y cítricos. Boca: Burbuja muy bien integrada, acidez equilibrada, fresco, agradable y persistente. Maridaje: aperitivos, mariscos, pescados, ensaladas, solo sin comida, final de comida. Temperatura de servicio: 5-6 ºC.</g:description>
+    <g:link>https://www.tierranuestrahuelva.es/vino/espumoso-cantagrillos-brut-3751250</g:link>
+    <g:image_link>https://www.tierranuestrahuelva.es/img/13751250.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:brand>Tierra Nuestra Huelva</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Vinos &gt; Espumosos</g:product_type>
+    <g:google_product_category>499676</g:google_product_category>
+    <g:price>7.90 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
@@ -4659,21 +4629,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>10103643</g:id>
-    <g:title>Leirana RM Albariño Blanco 2025</g:title>
-    <g:description>Albariño de Rías Baixas elaborado por Forjas del Salnés con fermentación parcial en fudres, que aporta complejidad a su perfil floral y frutal. Fresco, equilibrado y muy expresivo, ideal para quienes buscan un blanco atlántico con carácter. Vista: Amarillo verdoso con ribetes metálicos, limpio y brillante. Nariz: Aromas de flores blancas, jazmín y hierbas secas. Boca: Sabroso, equilibrado y muy frutal.</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/leirana-rm-albarino-blanco-2025-103643</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10103643.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Forjas del Salnés</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Blancos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>18.00 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>10103846</g:id>
     <g:title>Libero Zalema Blanco 2024</g:title>
     <g:description>Un blanco único del Condado de Huelva que combina dos crianzas distintas: oxidativa de oloroso para la Zalema y bajo velo de flor para el Listán, logrando un vino untuoso, mineral y salino, perfecto para pescados, mariscos y arroces de costa. Vista: Amarillo pajizo con reflejos dorados brillantes. Nariz: Aromas atrayentes, fruta blanca madura y horneada con recuerdos sutiles de crianza oxidativa y bajo velo de flor. Boca: Tacto gustoso, untuoso y equilibrado. Fuerza mineral y salino, con influencia de las brisas y del Atlántico. Maridaje: pescados elaborados, carnes con su jugo natural, arroces de la costa, mariscos al vapor o al natural. Temperatura de servicio: 12-14 °C.</g:description>
@@ -6331,21 +6286,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>0.00 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>10374781</g:id>
-    <g:title>Pago de Carraovejas El Anejon Tinto 2021</g:title>
-    <g:description>El Anejón 2021 es un tinto de Ribera del Duero elaborado únicamente en añadas excepcionales, procedente de una singular parcela en terrazas frente al castillo de Peñafiel. Su elaboración artesanal —vendimia manual, doble selección baya a baya y crianza en barricas nuevas de roble francés de 600 litros— le otorga un carácter delicado, intenso y de gran personalidad. Nariz: Aromáticas que impregnan cada bancal de la ladera. Boca: Carácter delicado e intenso. Boca infinita que susurra que este vino nace de un ecosistema inédito.</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/pago-de-carraovejas-el-anejon-tinto-2021-374781</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10374781.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Pago de Carraovejas</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Tintos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>86.80 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>10012445</g:id>
     <g:title>Pago de los Capellanes Crianza Tinto 2024 · Estuche</g:title>
     <g:description>Tinto · D. O. Ribera del Duero · Uvas Tempranillo · Añada 2024</g:description>
@@ -6609,6 +6549,22 @@
     <g:product_type>Vinos &gt; Generosos</g:product_type>
     <g:google_product_category>499676</g:google_product_category>
     <g:price>52.70 EUR</g:price>
+    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
+  </item>
+  <item>
+    <g:id>10103597</g:id>
+    <g:title>Parada de Atauta 14M Tempranillo Tinto 2022</g:title>
+    <g:description>Tinto · D. O. Ribera del Duero · Uvas Tempranillo · Añada 2022</g:description>
+    <g:link>https://www.tierranuestrahuelva.es/vino/parada-de-atauta-14m-tempranillo-tinto-2022-103597</g:link>
+    <g:image_link>https://www.tierranuestrahuelva.es/img/10103597.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:brand>Dominio de Atauta</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Vinos &gt; Tintos</g:product_type>
+    <g:google_product_category>499676</g:google_product_category>
+    <g:price>19.00 EUR</g:price>
+    <g:sale_price>15.20 EUR</g:sale_price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
@@ -7638,7 +7594,7 @@
     <g:identifier_exists>no</g:identifier_exists>
     <g:product_type>Destilados</g:product_type>
     <g:google_product_category>417</g:google_product_category>
-    <g:price>36.50 EUR</g:price>
+    <g:price>37.00 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
@@ -8907,6 +8863,22 @@
     <g:product_type>Vinos &gt; Dulces</g:product_type>
     <g:google_product_category>499676</g:google_product_category>
     <g:price>4.60 EUR</g:price>
+    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
+  </item>
+  <item>
+    <g:id>10103598</g:id>
+    <g:title>Viridiana Roble Tempranillo Tinto 2024</g:title>
+    <g:description>Tinto · D. O. Ribera del Duero · Uvas Tempranillo · Añada 2024</g:description>
+    <g:link>https://www.tierranuestrahuelva.es/vino/viridiana-roble-tempranillo-tinto-2024-103598</g:link>
+    <g:image_link>https://www.tierranuestrahuelva.es/img/10103598.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:brand>Dominio de Atauta</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Vinos &gt; Tintos</g:product_type>
+    <g:google_product_category>499676</g:google_product_category>
+    <g:price>7.20 EUR</g:price>
+    <g:sale_price>5.60 EUR</g:sale_price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
@@ -10553,20 +10525,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>10103948</g:id>
-    <g:title>Wine Aerator 1854660 Vacuvin</g:title>
-    <g:description>Wine Aerator 1854660 Vacuvin</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/wine-aerator-1854660-vacuvin</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10103948.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Vacu Vin</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Accesorios</g:product_type>
-    <g:price>7.80 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>13752007</g:id>
     <g:title>Bizcocho Chocolate Biscuiterie Provence S/Gluten</g:title>
     <g:description>Bizcocho Chocolate Biscuiterie Provence S/Gluten</g:description>
@@ -11178,6 +11136,21 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
+    <g:id>10104001</g:id>
+    <g:title>Manzanilla La Gabriela</g:title>
+    <g:description>La Bodega Miguel Sánchez Ayala fue fundada en 1789, permaneciendo en manos de la familia Sanchez-Cuevas hasta 1983, momento en el que fue adquirida por sus actuales propietarios, la familia Barrero. Se encuentra en el Barrio Bajo de Sanlúcar de Barrameda, en una zona robada al Estuario del Guadalquivir a lo largo de los siglos, esta bodega estuvo durante años rodeada de navazos, huertos que se forma en los arenales inmediatos a las playas. Una bodega con unos vinos entipados , que hacen las delicias de grandes Negociant como el Equipo Navazos y sus Botas numeras.</g:description>
+    <g:link>https://www.tierranuestrahuelva.es/vino/manzanilla-la-gabriela</g:link>
+    <g:image_link>https://www.tierranuestrahuelva.es/img/10104001.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:brand>Bodegas Barrero</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Vinos &gt; Generosos</g:product_type>
+    <g:google_product_category>499676</g:google_product_category>
+    <g:price>10.40 EUR</g:price>
+    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
+  </item>
+  <item>
     <g:id>10213037</g:id>
     <g:title>PX Real Tesoro MRT</g:title>
     <g:description>Marqués del Real Tesoro Pedro Ximénez es un vino dulce de color caoba que en nariz ofrece los característicos aromas dulzones de las frutas secas como los dátiles, higos y pasas acompañados de aromas melosos y acompotados. En boca pasa untuoso y dulce pero con una nota cítrica que le aporta frescor. Un vino sabroso y de final largo.</g:description>
@@ -11446,21 +11419,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>13751171</g:id>
-    <g:title>Champagne Moët &amp; Chandon Grand Vintage Brut 2016</g:title>
-    <g:description>Moët &amp; Chandon fue fundada en 1743 por Claude Moët, un corredor de vinos, y propietario de viñedos en el valle del Marne. Moët &amp; Chandon ,gama Grand Vintage, sólo se elabora en años excepcionales, cosa harta difícil en un clima tan septentrional como el de la Champagne, siendo las últimas cuvées comercializadas bajo tal, las de 2004, 2006 y esta 2008. En 2008 el invierno fue suave y la primavera principalmente lluviosa y gris, seguido de un verano frío y seco. La últimos días de la maduración estuvo marcada por los vientos del noroeste que favorecieron una maduración adecuada, unas uvas sanas y una cosecha fácil. Gran Vintage se somete a una crianza en botella próxima a los 7 años, seguido de unos meses de maduración en botella tras el degüelle.</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/champagne-moet-chandon-grand-vintage-brut-2016</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/13751171.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Moët &amp; Chandon</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Espumosos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>68.80 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>10213038</g:id>
     <g:title>Champagne Moët &amp; Chandon Ice Rosé Imperial</g:title>
     <g:description>Pinot Noir,Pinot Meunier y Chardonnay</g:description>
@@ -11476,18 +11434,18 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>13751894</g:id>
-    <g:title>Champagne Rosé Moët &amp; Chandon Grand Vintage 2015</g:title>
-    <g:description>Pinot Noir y Chardonnay</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/champagne-rose-moet-chandon-grand-vintage-2015</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/13751894.jpg</g:image_link>
+    <g:id>10254635</g:id>
+    <g:title>Champagne Rosé Moët &amp; Chandon Brut Imperial</g:title>
+    <g:description>Moët &amp; Chandon fue fundada en 1743 por Claude Moët, un corredor de vinos, y propietario de viñedos en el valle del Marne. Moët Rosé Impérial es el champagne elaborado con Pinot Noir y Meunier en un 40% a 50%, del cual el 10% es tinto, junto con un 10-15% de Chardonnay, la cual aporta frescura y frutalidad.</g:description>
+    <g:link>https://www.tierranuestrahuelva.es/vino/champagne-rose-moet-chandon-brut-imperial</g:link>
+    <g:image_link>https://www.tierranuestrahuelva.es/img/10254635.jpg</g:image_link>
     <g:availability>in_stock</g:availability>
     <g:condition>new</g:condition>
     <g:brand>Moët &amp; Chandon</g:brand>
     <g:identifier_exists>no</g:identifier_exists>
     <g:product_type>Vinos &gt; Espumosos</g:product_type>
     <g:google_product_category>499676</g:google_product_category>
-    <g:price>77.00 EUR</g:price>
+    <g:price>60.80 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
@@ -11593,21 +11551,6 @@
     <g:product_type>Vinos &gt; Generosos</g:product_type>
     <g:google_product_category>499676</g:google_product_category>
     <g:price>9.00 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
-    <g:id>13750252</g:id>
-    <g:title>Vino de Naranja Melquiades Saenz (75 cl)</g:title>
-    <g:description>Zalema</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/vino-de-naranja-melquiades-saenz-75cl</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/13750252.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Bodegas Diezmo Nuevo</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Generosos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>11.40 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
@@ -12030,21 +11973,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>10374971</g:id>
-    <g:title>Cortijo Los Aguilares Tinto 2025</g:title>
-    <g:description>Tempranillo, Garnacha y Syrah</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/cortijo-los-aguilares-tinto-2025</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10374971.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Cortijo Los Aguilares</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Tintos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>11.20 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>10254701</g:id>
     <g:title>Casa Castillo El Molar 12 Meses Tinto 2023</g:title>
     <g:description>El Molar es un 100% Garnacha con un perfil inédito con respecto a otros vinos elaborados con esta misma variedad, ya que el sureste de España no suele ser su zona de procedencia más habitual. Casa Castillo muestra su dominio de esta casta para presentar un tinto sumamente disfrutable , de carácter goloso , marcado por una amplia frescura y fluidez .</g:description>
@@ -12447,6 +12375,21 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
+    <g:id>10101325</g:id>
+    <g:title>Magnum Pago de los Capellanes Crianza Tinto 2023</g:title>
+    <g:description>Tempranillo</g:description>
+    <g:link>https://www.tierranuestrahuelva.es/vino/magnum-pago-de-los-capellanes-crza-tinto-2023</g:link>
+    <g:image_link>https://www.tierranuestrahuelva.es/img/10101325.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:brand>Pago de los Capellanes</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Vinos &gt; Tintos</g:product_type>
+    <g:google_product_category>499676</g:google_product_category>
+    <g:price>55.60 EUR</g:price>
+    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
+  </item>
+  <item>
     <g:id>10012235</g:id>
     <g:title>Pago de los Capellanes Reserva Tinto 2023</g:title>
     <g:description>Tempranillo</g:description>
@@ -12625,21 +12568,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>10103233</g:id>
-    <g:title>Magnum La Planta Roble Tinto 2023 (1,5 L)</g:title>
-    <g:description>Tinto Fino 100%</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/magnum-la-planta-roble-tinto-2023-1-5l</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10103233.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Arzuaga Navarro</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Tintos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>18.50 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>10374763</g:id>
     <g:title>El Tutor Verdejo Blanco 2025</g:title>
     <g:description>Verdejo</g:description>
@@ -12802,6 +12730,21 @@
     <g:product_type>Vinos &gt; Tintos</g:product_type>
     <g:google_product_category>499676</g:google_product_category>
     <g:price>26.95 EUR</g:price>
+    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
+  </item>
+  <item>
+    <g:id>13751992</g:id>
+    <g:title>Begoña Jovellar 5º Año Tinto 2022</g:title>
+    <g:description>Tinta del Pais</g:description>
+    <g:link>https://www.tierranuestrahuelva.es/vino/begona-jovellar-5o-ano-tinto-2022</g:link>
+    <g:image_link>https://www.tierranuestrahuelva.es/img/13751992.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:brand>Jovellar</g:brand>
+    <g:identifier_exists>no</g:identifier_exists>
+    <g:product_type>Vinos &gt; Tintos</g:product_type>
+    <g:google_product_category>499676</g:google_product_category>
+    <g:price>40.00 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
