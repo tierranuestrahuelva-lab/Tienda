@@ -3221,21 +3221,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>10102108</g:id>
-    <g:title>Frangelico Licor de Avellanas</g:title>
-    <g:description>Frangelico Licor de Avellanas</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/frangelico-licor-de-avellanas-102108</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10102108.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Tierra Nuestra Huelva</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Destilados</g:product_type>
-    <g:google_product_category>417</g:google_product_category>
-    <g:price>15.90 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>10101642</g:id>
     <g:title>Gaba Do Xil Godello &quot;O Barreiro&quot; Blanco 2025</g:title>
     <g:description>Blanco de viñedo único O Barreiro, elaborado con uvas 100% propias de viticultura ecológica sobre suelos de pizarra en Valdeorras. Godello con crianza sobre lías que aporta amplitud y equilibrio, fiel al carácter atlántico-continental de la zona.</g:description>
@@ -10539,20 +10524,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>13751240</g:id>
-    <g:title>Bizcocho Gateau Moelleux Almen-Limon 225gr CELIACO</g:title>
-    <g:description>Bizcocho Gateau Moelleux Almen-Limon 225gr CELIACO</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/bizcocho-gateau-moelleux-almen-limon-225gr-celiaco</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/13751240.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Tierra Nuestra Huelva</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Gourmet</g:product_type>
-    <g:price>11.90 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>13752005</g:id>
     <g:title>Cocktail Casa Gispert Mix Frutos Secos 125gr</g:title>
     <g:description>Cocktail Casa Gispert Mix Frutos Secos 125gr</g:description>
@@ -12744,7 +12715,7 @@
     <g:identifier_exists>no</g:identifier_exists>
     <g:product_type>Vinos &gt; Tintos</g:product_type>
     <g:google_product_category>499676</g:google_product_category>
-    <g:price>40.00 EUR</g:price>
+    <g:price>39.00 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
