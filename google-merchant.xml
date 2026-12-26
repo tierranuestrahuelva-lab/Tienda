@@ -10580,20 +10580,6 @@
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
-    <g:id>13752006</g:id>
-    <g:title>Pate de Berenjena Naroa Vegano y Sin Gluten 110g</g:title>
-    <g:description>Pate de Berenjena Naroa Vegano y Sin Gluten 110g</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/pate-de-berenjena-naroa-vegano-y-sin-gluten-110g</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/13752006.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Tierra Nuestra Huelva</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Gourmet</g:product_type>
-    <g:price>4.50 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
     <g:id>13751998</g:id>
     <g:title>Pate de Cerdo Iberico La Charra Lata 100gr</g:title>
     <g:description>Pate de Cerdo Iberico La Charra Lata 100gr</g:description>
@@ -11776,21 +11762,6 @@
     <g:product_type>Vinos &gt; Tintos</g:product_type>
     <g:google_product_category>499676</g:google_product_category>
     <g:price>33.90 EUR</g:price>
-    <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
-  </item>
-  <item>
-    <g:id>10010012</g:id>
-    <g:title>Magnum Roda Reserva Tinto 2022 (1,5 L)</g:title>
-    <g:description>Tempranillo, Garnacha y Mazuelo</g:description>
-    <g:link>https://www.tierranuestrahuelva.es/vino/magnum-roda-rva-tinto-2022-1-5l</g:link>
-    <g:image_link>https://www.tierranuestrahuelva.es/img/10010012.jpg</g:image_link>
-    <g:availability>in_stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:brand>Bodegas Roda</g:brand>
-    <g:identifier_exists>no</g:identifier_exists>
-    <g:product_type>Vinos &gt; Tintos</g:product_type>
-    <g:google_product_category>499676</g:google_product_category>
-    <g:price>66.20 EUR</g:price>
     <g:shipping><g:country>ES</g:country><g:service>Estándar 48-72 h</g:service><g:price>7.95 EUR</g:price></g:shipping>
   </item>
   <item>
